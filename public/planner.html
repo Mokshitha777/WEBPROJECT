@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Planner - StudyFlow</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+<h2>StudyFlow</h2>
+<a href="dashboard.html">Dashboard</a>
+<a href="planner.html">Planner</a>
+<a href="timer.html">Timer</a>
+<a href="notes.html">Notes</a>
+<a href="resources.html">Resources</a>
+
+<button onclick="toggleDark()">Toggle Mode</button>
+</div>
+
+<div class="main">
+<h1>Study Planner</h1>
+
+<input id="taskInput" placeholder="Enter study task">
+<input id="taskDate" type="date">
+<button onclick="addTask()">Add Task</button>
+
+<div id="taskList"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

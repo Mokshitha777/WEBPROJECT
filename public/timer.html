@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Focus Timer - StudyFlow</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+<h2>StudyFlow</h2>
+<a href="dashboard.html">Dashboard</a>
+<a href="planner.html">Planner</a>
+<a href="timer.html">Timer</a>
+<a href="notes.html">Notes</a>
+<a href="resources.html">Resources</a>
+
+<button onclick="toggleDark()">Toggle Mode</button>
+</div>
+
+<div class="main">
+<h1>Focus Timer</h1>
+
+<input id="customTime" type="number" placeholder="Set minutes">
+<button onclick="setCustomTime()">Set Time</button>
+
+<br><br>
+
+<div class="timerCircle">
+<div id="timer" class="timer">00:25:00</div>
+</div>
+
+<br>
+
+<button onclick="startTimer()">Start</button>
+<button onclick="pauseTimer()">Pause</button>
+<button onclick="resetTimer()">Reset</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

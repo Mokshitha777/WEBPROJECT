@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Poppins,sans-serif;
+}
+
+:root{
+  --bg:#f4f6fb;
+  --card:white;
+  --text:#111;
+  --primary:#6366f1;
+}
+
+.dark{
+  --bg:#0f172a;
+  --card:#1f2933;
+  --text:#e5e7eb;
+}
+
+body{
+  display:flex;
+  min-height:100vh;
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* Sidebar */
+.sidebar{
+  width:230px;
+  background:var(--primary);
+  color:white;
+  padding:20px;
+}
+
+.sidebar h2{
+  margin-bottom:25px;
+}
+
+.sidebar a{
+  display:block;
+  color:white;
+  text-decoration:none;
+  padding:10px;
+  border-radius:8px;
+  margin:6px 0;
+}
+
+.sidebar a:hover{
+  background:rgba(255,255,255,0.2);
+}
+
+/* Main content */
+.main{
+  flex:1;
+  padding:30px;
+}
+
+/* Cards */
+.card{
+  background:var(--card);
+  padding:20px;
+  border-radius:15px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.1);
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:15px;
+}
+
+/* Inputs */
+input,textarea{
+  width:100%;
+  padding:12px;
+  border-radius:8px;
+  border:1px solid #ccc;
+  margin:10px 0;
+}
+
+button{
+  background:var(--primary);
+  color:white;
+  border:none;
+  padding:10px 15px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.task{
+  display:flex;
+  justify-content:space-between;
+  padding:10px;
+  margin:6px 0;
+  background:rgba(0,0,0,0.05);
+  border-radius:8px;
+}
+
+/* Timer Circle */
+.timerCircle{
+  width:240px;
+  height:240px;
+  border-radius:50%;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:conic-gradient(var(--primary) 360deg,#ddd 0deg);
+}
+
+.timer{
+  font-size:24px;
+  font-weight:bold;
+}
+
+/* Login */
+.loginBody{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  background:linear-gradient(135deg,#6366f1,#22c55e);
+}
+
+.loginCard{
+  background:white;
+  padding:40px;
+  width:350px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.loginCard button{
+  width:100%;
+}
+/* Fix login text color */
+.loginCard,
+.loginCard h2,
+.loginCard p {
+  color: #111;
+}

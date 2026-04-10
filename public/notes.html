@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Notes - StudyFlow</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+<h2>StudyFlow</h2>
+<a href="dashboard.html">Dashboard</a>
+<a href="planner.html">Planner</a>
+<a href="timer.html">Timer</a>
+<a href="notes.html">Notes</a>
+<a href="resources.html">Resources</a>
+
+<button onclick="toggleDark()">Toggle Mode</button>
+</div>
+
+<div class="main">
+<h1>Notes</h1>
+
+<textarea id="noteInput" rows="5" placeholder="Write notes..."></textarea>
+
+<button onclick="saveNote()">Save Note</button>
+
+<br><br>
+
+<div id="notesBox" class="grid"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
